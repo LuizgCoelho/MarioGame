@@ -18,16 +18,16 @@ O jogador controla o **Zenitsu**, que precisa pular para desviar do **Muzan** e 
 
 DemonSlayerGame/
 │
-├── index.html # Estrutura principal do jogo
+├── index.html        # Estrutura principal do jogo
 ├── css/
-│ └── style.css # Estilos e animações
+│   └── style.css     # Estilos e animações
 ├── js/
-│ └── script.js # Lógica do jogo
+│   └── script.js     # Lógica do jogo
 ├── images/
-│ ├── zenitsu.gif
-│ ├── muzankibutsuji.png
-│ ├── corvo.gif
-│ └── game-over-zenitsu.png
+│   ├── zenitsu.gif
+│   ├── muzankibutsuji.png
+│   ├── corvo.gif
+│   └── game-over-zenitsu.png
 └── README.md
 
 
@@ -49,10 +49,9 @@ DemonSlayerGame/
 
 2. Abra o arquivo index.html no navegador.
 💡 Para evitar problemas de carregamento de imagens, use uma extensão como Live Server no VS Code ou um servidor simples em Node:
+   npx http-server .
 
-npx http-server .
-
-📸 Preview
+## 📸 Preview
 <img width="1897" height="577" alt="image" src="https://github.com/user-attachments/assets/c8bfd3a2-8f8e-4cee-a045-c10e761eedf9" />
 
 ## 📌 Roadmap de Melhorias
