@@ -8,46 +8,96 @@ html, body {
     height: 100%;
     width: 100%;
     overflow: hidden;
+    
+}
+
+.menu {
+    width: 300px;
+}
+
+@media (max-width: 768px) {
+    .menu {
+        width: 100%; 
+    }
+}
+
+#restart {
+    display: none; /* começa escondido */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.5em;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    color: black;
+    background: white; /* se quiser */
+    padding: 10px 20px; /* deixa clicável */
+    border-radius: 8px;
+    cursor: pointer;
 }
 
 .game-board {
+    background: linear-gradient(rgb(87, 194, 243), rgba(255, 246, 246, 0.781));
     width: 100%;
     height: 550px;
     position: relative;
     overflow: hidden;
-    background: linear-gradient(#87CEEB, #E0F6FF);
+    border-bottom: 15px solid green;
 }
 
-.ground {
+.castle {
     width: 100%;
-    flex-grow: 1;
-    background-size: cover;
 }
 
-.clouds {
-    width: 550px;
+#score {
     position: absolute;
-    animation: clouds-animation 20s infinite linear;
+    top: 30px;
+    right: 20px;
+    font-size: 1em;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    color: rgb(105, 103, 103);
 }
 
-.pipe {
+#lose {
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 5em;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+    color: black;
+}
+
+.corvo {
+    width: 320px;
+    margin-top: -60px;
+    position: absolute;
+    animation: corvo-animation 5s infinite linear;
+}
+
+.muzan {
     position: absolute;
     bottom: 0;
-    width: 80px;
-    animation: pipe-animation 1.5s infinite linear;
+    margin-bottom: -15px;
+    width: 160px;
+    animation: muzan-animation 2s infinite linear;
 }
 
-.mario {
-    width: 150px;
+.zenitsu {
+    width: 130px;
     position: absolute;
     bottom: 0;
+    transform: scaleX(-1);      
 }
 
 .jump {
     animation: jump 500ms ease-out;
 }
 
-@keyframes pipe-animation {
+@keyframes muzan-animation {
     from {
         right: -80px;
     }
@@ -74,9 +124,9 @@ html, body {
     }
 }
 
-@keyframes clouds-animation {
+@keyframes corvo-animation {
     from {
-        right: -550px;
+        right: -300px;
     }
     to {
         right: 100%;
