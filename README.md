@@ -15,21 +15,21 @@ O jogador controla o **Zenitsu**, que precisa pular para desviar do **Muzan** e 
 ---
 
 ## 📂 Estrutura do Projeto
-
+``` 
 DemonSlayerGame/
 │
-├── index.html        # Estrutura principal do jogo
+├── index.html
 ├── css/
-│   └── style.css     # Estilos e animações
+│   └── style.css
 ├── js/
-│   └── script.js     # Lógica do jogo
+│   └── script.js
 ├── images/
 │   ├── zenitsu.gif
 │   ├── muzankibutsuji.png
 │   ├── corvo.gif
 │   └── game-over-zenitsu.png
 └── README.md
-
+```
 
 ---
 
